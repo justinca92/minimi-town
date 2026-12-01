@@ -1,6 +1,10 @@
 {
   "name": "minimi-town",
   "version": "0.2.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/justinca92/minimi-town.git"
+  },
   "description": "Steam Deck home screen as a street of game storefronts, with a penguin that walks you to your game",
   "type": "module",
   "scripts": {
